@@ -29,9 +29,22 @@ import operator
 # https://github.com/hirunogohan08/hirunogohan-templates/blob/main/start.py
 # https://docs.google.com/document/d/1hXZidjUHJUFaYYOSN34VY6HnevXTv1rL7eIJ5bRqhjQ/edit?tab=t.ylp570je24ai#heading=h.7lfmyfde7zw1
 # fmt: off
+# --- 実行制限 ---
 sys.setrecursionlimit(2 * 10**6)
+
+if hasattr(sys, "set_int_max_str_digits"):
+    sys.set_int_max_str_digits(0)
+
+try:
+    import pypyjit  # type: ignore
+    pypyjit.set_param("max_unroll_recursion=-1")
+except ImportError:
+    pass
+
+# --- 入出力 ---
 input = lambda: sys.stdin.readline().rstrip()
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
+
 def print(*args, sep=" ", end="\n", file=None, flush=False):
     file = file or sys.stdout
     sep = " " if sep is None else sep
@@ -53,3 +66,4 @@ DIR9 = DIR8 + [(0, 0)]
 flag, ans, cnt = False, 0, 0
 
 # ===== Go Writing =====
+
