@@ -20,6 +20,7 @@ import io
 import math
 import numpy as np
 import random
+import re
 import string
 import sys
 import time
