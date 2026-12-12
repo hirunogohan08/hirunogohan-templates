@@ -14,7 +14,6 @@ from itertools import (
     repeat,
     chain,
     accumulate,
-    batched,
     islice,
     pairwise,
     tee,
