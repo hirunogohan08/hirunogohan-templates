@@ -39,7 +39,7 @@ import operator
 # ===== 設定・制限解除 =====
 # https://github.com/hirunogohan08/hirunogohan-templates/blob/main/start.py
 # https://docs.google.com/document/d/1hXZidjUHJUFaYYOSN34VY6HnevXTv1rL7eIJ5bRqhjQ/edit?tab=t.ylp570je24ai#heading=h.7lfmyfde7zw1
-# https://github.com/hirunogohan08/hirunogohan-templates/blob/main/SCC%EF%BC%88%E5%BC%B7%E9%80%A3%E7%B5%90%E6%88%90%E5%88%86%E5%88%86%E8%A7%A3%EF%BC%89
+# https://github.com/hirunogohan08/hirunogohan-templates/blob/main/SCC%EF%BC%88%E5%BC%B7%E9%80%A3%E7%B5%90%E6%88%90%E5%88%86%E5%88%86%E8%A7%A3%EF%BC%89.py
 # fmt: off
 # --- 実行制限 ---
 sys.setrecursionlimit(2 * 10**6)
