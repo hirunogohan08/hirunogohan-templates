@@ -25,16 +25,17 @@ from itertools import (
     takewhile,
     starmap,
 )
-from sortedcontainers import SortedSet, SortedList, SortedDict
 import io
 import math
-import numpy as np
 import random
 import re
 import string
 import sys
 import time
 import operator
+
+# from sortedcontainers import SortedSet, SortedList, SortedDict
+# import numpy as np
 
 # ===== 設定・制限解除 =====
 # https://github.com/hirunogohan08/hirunogohan-templates/blob/main/start.py
@@ -54,7 +55,7 @@ except ImportError:
 
 # --- 入出力 ---
 input = lambda: sys.stdin.readline().rstrip()
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
+# sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
 def print(*args, sep=" ", end="\n", file=None, flush=False):
     file = file or sys.stdout
@@ -77,4 +78,3 @@ DIR9 = DIR8 + [(0, 0)]
 flag, ans, cnt = False, 0, 0
 
 # ===== Go Writing =====
-
