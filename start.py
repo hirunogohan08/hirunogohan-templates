@@ -1,5 +1,5 @@
 from bisect import bisect_left, bisect_right
-from collections import Counter, defaultdict, deque
+from collections import defaultdict, deque, Counter as _Counter
 from collections.abc import Iterable
 from copy import deepcopy as copy
 from fractions import Fraction
@@ -63,6 +63,10 @@ def print(*args, sep=" ", end="\n", file=None, flush=False):
     end = "\n" if end is None else end
     file.write(sep.join(map(str, args)) + end)
     flush and file.flush()
+
+# --- 関数 ---
+def Counter(A, reverse=False):
+    return sorted(_Counter(A).items(), key=lambda x: x[1], reverse=reverse)
 # fmt: on
 
 # ===== 定数・リスト =====
